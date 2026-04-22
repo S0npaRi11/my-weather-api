@@ -35,5 +35,5 @@ jobs:
       - name: Deploy to Azure Web App
         uses: azure/webapps-deploy@v3
         with:
-          app-name: 'my-weather-api-frh2gmefg8c6h2aj'  # ← use your exact app name from the URL
+          app-name: 'my-weather-api'  # ← use your exact app name from the URL
           package: ./publish
