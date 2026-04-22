@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "30yukPyU0OVOxc9fCP+3azeM4wcp/xNMm41Ag+z5MCQ=",
+  "Source": "MyWeatherApi",
+  "BasePath": "_content/MyWeatherApi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
