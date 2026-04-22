@@ -27,13 +27,18 @@ jobs:
       - name: Publish
         run: dotnet publish --configuration Release --output ./publish
 
+      - name: Zip the publish output
+        run: cd publish && zip -r ../deploy.zip .
+
       - name: Azure Login
         uses: azure/login@v2
         with:
           creds: ${{ secrets.AZURE_CREDENTIALS }}
 
-      - name: Deploy to Azure Web App
-        uses: azure/webapps-deploy@v3
-        with:
-          app-name: 'my-weather-api'  # ← use your exact app name from the URL
-          package: ./publish
+      - name: Deploy via Azure CLI
+        run: |
+          az webapp deploy \
+            --resource-group AZ-204-practice \
+            --name my-weather-api \
+            --src-path deploy.zip \
+            --type zip
